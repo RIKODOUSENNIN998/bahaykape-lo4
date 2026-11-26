@@ -6,6 +6,10 @@ document.getElementById("orderForm").addEventListener("submit", function (e) {
   var qty = parseInt(document.getElementById("qty").value, 10);
   var ok = true;
 
+  document.getElementById("nameError").textContent = "";
+  document.getElementById("mobileError").textContent = "";
+  document.getElementById("qtyError").textContent = "";
+
   if (name === "") {
     document.getElementById("nameError").textContent = "Please enter your name.";
     ok = false;
